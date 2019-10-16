@@ -12,13 +12,13 @@
 [alias]
 	a = !git config --global
 	alias = config --get-regexp ^alias\\.
-	amd = !git add -A && git commit --amend --no-edit
+	amd = !git add -A :/ && git commit --amend --no-edit
 	sub = !git submodule update --init --recursive
 	p = !git push origin $(git rev-parse --abbrev-ref HEAD)
 	lg = !git log --all --graph --oneline --date=short --pretty=format:\"%C(yellow)%h%Creset%C(red)%C(bold)%d%Creset%C(white)(%cd)%Creset %s\"
 	unstream = !git branch --unset-upstream
 	upstream = !git branch --set-upstream-to=origin/$(git rev-parse --abbrev-ref HEAD)
-	adds = !git add . && git commit -m
+	adds = !git add -A :/ && git commit -m
 	subclone = !git clone --recurse-submodules -j8
 	reedit = "!f() { $(git config core.editor) -- $(git diff --name-only $1); }; f"
 	edit-unmerged = "!f() { git diff --name-status --diff-filter=U | cut -f2 ; }; code `f`"
