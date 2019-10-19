@@ -1,6 +1,7 @@
 " Use Vim settings, rather then Vi settings (much better!).
 " This must be first, because it changes other options as a side effect.
-set nocompatible
+gg
+
 
 " source ~/.vimrc.before if it exists.
 if filereadable(expand("~/.vimrc.before"))
@@ -98,10 +99,7 @@ set list listchars=tab:\ \ ,trail:·
 set linebreak    "Wrap lines at convenient points
 
 " ================ Custom Settings ========================
-
-" Window pane resizing
-nnoremap <silent> <Leader>[ :exe "resize " . (winheight(0) * 3/2)<CR>
-nnoremap <silent> <Leader>] :exe "resize " . (winheight(0) * 2/3)<CR>
+:
 
 " ===== Seeing Is Believing =====
 " " Assumes you have a Ruby with SiB available in the PATH
