@@ -158,3 +158,8 @@ touch .vimrc; mkdir .vim
 
 - `c + i + t` will remove the code between HTML tags, such as: `<div>Some content</div>`
 - `c + i + }` will remove the code inside of a JavaScript function
+
+### Plugin 'mattn/emmet-vim'
+"--EMMET CONFIG --
+"Redefine trigger key
+let g:user_emmet_leader_key=','
