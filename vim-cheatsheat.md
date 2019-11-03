@@ -1,4 +1,10 @@
 ## Vim Cheat Sheet
+### register
+`:%y+ allows you to copy the current file to the clipboard`
+`:let @+ = @: in order to copy the last command to the clipboard`
+`Ctrl-r + to paste the clipboard content`
+`Ctrl-r =    then in command line :system('ls') <enter>` to paste file list to the buffer`
+`:%s/<Ctrl-r />/mustache/g`
 
 ### Navigation
 
