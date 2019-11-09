@@ -1,10 +1,7 @@
 Ansible: Automating App Build and Deployment from a Github Repository
 Clone, build and deploy a React project from Github, with an Ansible Playbook
-Ross Bulat
-Ross Bulat
-Follow
-Jul 22 · 14 min read
-![hero](https://miro.medium.com/max/1500/1*tvj9GvszAXU2176vaES2Ow.jpeg)
+
+![ansible_hero](https://user-images.githubusercontent.com/56853822/68523019-22f65200-02f6-11ea-9474-886b2b798ea6.jpg)
 ### From Github to Deployment — Automatically
 Ansible, an IT automation framework (and my automation framework of choice) opens the doors for automated deployment of applications, whether that be on a single VPS or throughout an entire datacenter. <br>
 The collection of features Ansible offers makes it suitable for a wide range of automated tasks, from provisioning, server configuration management, and of course, application deployment. The built-in modules Ansible offers, and overall requirements for Javascript based apps — React, Angular, and Webpack based apps that require a building (or bundling) processes — make Ansible an elegant solution for automating the entire process. <br>
