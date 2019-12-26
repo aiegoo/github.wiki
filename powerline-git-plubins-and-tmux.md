@@ -3,3 +3,20 @@ https://medium.com/@slmeng/how-to-install-powerline-fonts-in-windows-b2eedecace5
 
 `set-executionPolicy Bypass / Default
 설치 위치는 c/win32 ...
+
+[-]// tmux -d to create a new session with detached window
+
+[article](https://stackoverflow.com/questions/48997929/how-do-i-create-a-tmux-session-with-multiple-windows-already-opened)
+
+tmx () {
+    # Use -d to allow the rest of the function to run
+    tmux new-session -d -s SessionName
+    tmux new-window -n Win1
+    # -d to prevent current window from changing
+    tmux new-window -d -n Win2
+    tmux new-window -d -n Win3
+    tmux new-window -d -n Win4
+    # -d to detach any other client (which there shouldn't be,
+    # since you just created the session).
+    tmux attach-session -d -t SessionName
+}
