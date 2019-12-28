@@ -20,3 +20,12 @@ tmx () {
     # since you just created the session).
     tmux attach-session -d -t SessionName
 }
+
+### tmux powerline
+ sudo locale
+\ sudo locale-gen "en_US.UTF-8"
+\  sudo dpkg-reconfigure locales
+\ or y in $(locale | cut -d '=' -f 2| sort |uniq );do locale-gen $y
+\ vim /etc/locale.gen
+\ vim /etc/environment
+\ vim /etc/default/locale
