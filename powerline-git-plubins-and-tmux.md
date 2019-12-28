@@ -29,3 +29,17 @@ tmx () {
 \ vim /etc/locale.gen
 \ vim /etc/environment
 \ vim /etc/default/locale
+
+### sudo apt install powerline
+`/root/anaconda3/bin/powerline-daemon`
+\ `/usr/share/powerline/bindings/bash/powerline.sh`
+
+### system-wide config sudo su \ vim /etc/bash.bashrc
+`
+if [ -f `which powerline-daemon` ]; then
+  powerline-daemon -q
+  POWERLINE_BASH_CONTINUATION=1
+  POWERLINE_BASH_SELECT=1
+  . /usr/share/powerline/bindings/bash/powerline.sh
+fi
+`
