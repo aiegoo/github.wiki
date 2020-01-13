@@ -10,6 +10,16 @@ Then log in using this
 http://127.0.0.1:8890/?token=2d5fec764a62202197e1692243f9433deb1682e8910e52e7
 Wait, no that is for the server
 http://127.0.0.1:8888/?token=2d5fec764a62202197e1692243f9433deb1682e8910e52e7
+
+
+The thing is, when you start it, it tells you the port and the ip, and everything you need to connect.
+
+All you have to do is forward that port to your PC via SSH
+ssh -N -L localhost:[Local Port]:localhost:[Server Port] root@178.128.223.232
+Of course, instead of [Local Port] and [Server port]
+Put in the correct ports
+User Avatar
+Where it is on the server, and where you want it locally
 ```
 
 netstat -tulpn
