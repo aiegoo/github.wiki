@@ -1,22 +1,22 @@
-Tutorial for Emmet.vim
+<pre style="word-wrap: break-word; white-space: pre-wrap;">Tutorial for Emmet.vim
 
-                                                    mattn <mattn.jp@gmail.com>
+                                                    mattn &lt;mattn.jp@gmail.com&gt;
 
 1. Expand an Abbreviation
 
-  Type the abbreviation as 'div>p#foo$*3>a' and type '<c-y>,'.
+  Type the abbreviation as 'div&gt;p#foo$*3&gt;a' and type '&lt;c-y&gt;,'.
   ---------------------
-  <div>
-      <p id="foo1">
-          <a href=""></a>
-      </p>
-      <p id="foo2">
-          <a href=""></a>
-      </p>
-      <p id="foo3">
-          <a href=""></a>
-      </p>
-  </div>
+  &lt;div&gt;
+      &lt;p id="foo1"&gt;
+          &lt;a href=""&gt;&lt;/a&gt;
+      &lt;/p&gt;
+      &lt;p id="foo2"&gt;
+          &lt;a href=""&gt;&lt;/a&gt;
+      &lt;/p&gt;
+      &lt;p id="foo3"&gt;
+          &lt;a href=""&gt;&lt;/a&gt;
+      &lt;/p&gt;
+  &lt;/div&gt;
   ---------------------
 
 2. Wrap with an Abbreviation
@@ -27,85 +27,85 @@ Tutorial for Emmet.vim
   test2
   test3
   ---------------------
-  Then do visual select(line wise) and type '<c-y>,'.
-  Once you get to the 'Tag:' prompt, type 'ul>li*'.
+  Then do visual select(line wise) and type '&lt;c-y&gt;,'.
+  Once you get to the 'Tag:' prompt, type 'ul&gt;li*'.
   ---------------------
-  <ul>
-      <li>test1</li>
-      <li>test2</li>
-      <li>test3</li>
-  </ul>
+  &lt;ul&gt;
+      &lt;li&gt;test1&lt;/li&gt;
+      &lt;li&gt;test2&lt;/li&gt;
+      &lt;li&gt;test3&lt;/li&gt;
+  &lt;/ul&gt;
   ---------------------
 
   If you type a tag, such as 'blockquote', then you'll see the following:
   ---------------------
-  <blockquote>
+  &lt;blockquote&gt;
       test1
       test2
       test3
-  </blockquote>
+  &lt;/blockquote&gt;
   ---------------------
 
 3. Balance a Tag Inward
 
-  type '<c-y>d' in insert mode.
+  type '&lt;c-y&gt;d' in insert mode.
 
 4. Balance a Tag Outward
 
-  type '<c-y>D' in insert mode.
+  type '&lt;c-y&gt;D' in insert mode.
 
 5. Go to the Next Edit Point
 
-  type '<c-y>n' in insert mode.
+  type '&lt;c-y&gt;n' in insert mode.
 
 6. Go to the Previous Edit Point
 
-  type '<c-y>N' in insert mode.
+  type '&lt;c-y&gt;N' in insert mode.
 
-7. Update an <img>’s Size
+7. Update an &lt;img&gt;’s Size
 
   Move cursor to the img tag.
   ---------------------
-  <img src="foo.png" />
+  &lt;img src="foo.png" /&gt;
   ---------------------
-  Type '<c-y>i' on img tag
+  Type '&lt;c-y&gt;i' on img tag
   ---------------------
-  <img src="foo.png" width="32" height="48" />
+  &lt;img src="foo.png" width="32" height="48" /&gt;
   ---------------------
 
 8. Merge Lines
 
-  select the lines, which include '<li>'
+  select the lines, which include '&lt;li&gt;'
   ---------------------
-  <ul>
-  	<li class="list1"></li>
-  	<li class="list2"></li>
-  	<li class="list3"></li>
-  </ul>
+  &lt;ul&gt;
+  	&lt;li class="list1"&gt;&lt;/li&gt;
+  	&lt;li class="list2"&gt;&lt;/li&gt;
+  	&lt;li class="list3"&gt;&lt;/li&gt;
+  &lt;/ul&gt;
   ---------------------
-  and then type '<c-y>m'
+  and then type '&lt;c-y&gt;m'
   ---------------------
-  <ul>
-  	<li class="list1"></li><li class="list2"></li><li class="list3"></li>
-  </ul>
+  &lt;ul&gt;
+  	&lt;li class="list1"&gt;&lt;/li&gt;&lt;li class="list2"&gt;&lt;/li&gt;&lt;li class="list3"&gt;&lt;/li&gt;
+  &lt;/ul&gt;
   ---------------------
 
 9. Remove a Tag
 
   Move cursor in block
   ---------------------
-  <div class="foo">
-  	<a>cursor is here</a>
-  </div>
+  &lt;div class="foo"&gt;
+  	&lt;a&gt;cursor is here&lt;/a&gt;
+  &lt;/div&gt;
   ---------------------
-  Type '<c-y>k' in insert mode.
+  Type '&lt;c-y&gt;k' in insert mode.
   ---------------------
-  <div class="foo">
+  &lt;div class="foo"&gt;
 
-  </div>
+  &lt;/div&gt;
   ---------------------
 
-  And type '<c-y>k' in there again.
+  And type '&lt;c-y&gt;k' in there again.
   ---------------------
 
   ---------------------
@@ -114,40 +114,40 @@ Tutorial for Emmet.vim
 
   Move the cursor inside block
   ---------------------
-  <div class="foo">
+  &lt;div class="foo"&gt;
   	cursor is here
-  </div>
+  &lt;/div&gt;
   ---------------------
-  Type '<c-y>j' in insert mode.
+  Type '&lt;c-y&gt;j' in insert mode.
   ---------------------
-  <div class="foo"/>
+  &lt;div class="foo"/&gt;
   ---------------------
 
-  And then type '<c-y>j' in there again.
+  And then type '&lt;c-y&gt;j' in there again.
   ---------------------
-  <div class="foo">
-  </div>
+  &lt;div class="foo"&gt;
+  &lt;/div&gt;
   ---------------------
 
 11. Toggle Comment
 
   Move cursor inside the block
   ---------------------
-  <div>
+  &lt;div&gt;
   	hello world
-  </div>
+  &lt;/div&gt;
   ---------------------
-  Type '<c-y>/' in insert mode.
+  Type '&lt;c-y&gt;/' in insert mode.
   ---------------------
-  <!-- <div>
+  &lt;!-- &lt;div&gt;
   	hello world
-  </div> -->
+  &lt;/div&gt; --&gt;
   ---------------------
-  Type '<c-y>/' in there again.
+  Type '&lt;c-y&gt;/' in there again.
   ---------------------
-  <div>
+  &lt;div&gt;
   	hello world
-  </div>
+  &lt;/div&gt;
   ---------------------
 
 12. Make an anchor from a URL
@@ -156,9 +156,9 @@ Tutorial for Emmet.vim
   ---------------------
   http://www.google.com/
   ---------------------
-  Type '<c-y>a'
+  Type '&lt;c-y&gt;a'
   ---------------------
-  <a href="http://www.google.com/">Google</a>
+  &lt;a href="http://www.google.com/"&gt;Google&lt;/a&gt;
   ---------------------
 
 13. Make some quoted text from a URL
@@ -167,13 +167,13 @@ Tutorial for Emmet.vim
   ---------------------
   http://github.com/
   ---------------------
-  Type '<c-y>A'
+  Type '&lt;c-y&gt;A'
   ---------------------
-  <blockquote class="quote">
-  	<a href="http://github.com/">Secure source code hosting and collaborative development - GitHub</a><br />
-  	<p>How does it work? Get up and running in seconds by forking a project, pushing an existing repository...</p>
-  	<cite>http://github.com/</cite>
-  </blockquote>
+  &lt;blockquote class="quote"&gt;
+  	&lt;a href="http://github.com/"&gt;Secure source code hosting and collaborative development - GitHub&lt;/a&gt;&lt;br /&gt;
+  	&lt;p&gt;How does it work? Get up and running in seconds by forking a project, pushing an existing repository...&lt;/p&gt;
+  	&lt;cite&gt;http://github.com/&lt;/cite&gt;
+  &lt;/blockquote&gt;
   ---------------------
 
 14. Installing emmet.vim for the language you are using:
@@ -196,7 +196,7 @@ Tutorial for Emmet.vim
   You can customize the behavior of the languages you are using.
 
   ---------------------
-  # cat >> ~/.vimrc
+  # cat &gt;&gt; ~/.vimrc
   let g:user_emmet_settings = {
   \  'php' : {
   \    'extends' : 'html',
@@ -210,3 +210,4 @@ Tutorial for Emmet.vim
   \  },
   \}
   ---------------------
+</pre>
